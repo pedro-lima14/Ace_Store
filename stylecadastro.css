@@ -1,0 +1,369 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;}
+    
+    #header1{
+        background-color: #012E40;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    
+    }
+    #pesquisa{
+        display: flex;
+    }
+    #pesquisa input{
+        width: 700px;
+        height: 4vh;
+    }
+    #quadrado{
+        height: 4vh;
+        background-color:#024959 ;
+        width: 6%;
+        position: relative;
+    }
+    #lupa{
+        width: 13px;
+        fill: white;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+    #carrinho{
+        width: 40%;
+        fill:#FFFFFF;
+    }
+    #carrinho:hover{
+        fill:#0b778f;
+    }
+    #user{
+        width: 40%;
+        fill:#0b778f;
+    }
+    #headesvgs{
+        width: 10%;
+        display: flex;
+        gap: 10%;
+    }
+    #header2{
+        
+    width: 100%;
+    height: 7vh;
+    background: #D9D9D9;
+    justify-content:center;
+    }
+    
+    ul{
+        display: flex;
+        list-style: none; 
+        justify-content: center;
+        gap: 10%;
+        
+    }
+    
+    .home{
+    width: 71px;
+    height: 29px;
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 29px;
+    color: #024959;}
+    
+    .lista{
+    
+    width: 95px;
+    height: 29px;
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 29px;
+    color: #000000;
+    }
+    
+    .lista:hover{
+        color: #024959;
+    }
+
+    #sectioncadastro{
+        height: 80vh;
+        text-align: center;
+        
+        
+    }
+    #sectioncadastro div{
+        margin-top: 4%;
+        height:60vh;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 5%;
+    }
+
+    #p1{
+font-family: 'Inter';
+font-weight: 900;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+color: #024959;
+
+
+    }
+    #p2{
+font-family: 'Inter';
+font-weight: 600;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+color: #000000;
+    }
+    
+    #sectioncadastro input{
+height: 100vh;
+width: 400px;
+box-sizing: border-box;
+background: #F8F8F8;
+border: 1px solid #000000;
+border-radius: 17px;
+
+    }
+    #p3{
+font-family: 'Inter';
+font-weight: 600;
+font-size: 100%;
+line-height: 24px;
+text-align: center;
+color: #7E7E7E;
+    }
+
+    #botoes button{
+        height: 5vh;
+        width: 200px;
+        background: #024959;
+        border-radius: 68px;
+        margin-bottom: 10px;
+
+    }
+    #botoes button:hover{
+
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1.7px solid #024959;
+    border-radius: 68px;
+    transition: 0.4s;
+
+    }
+    #botoes button:hover p{
+    color: #024959;
+    transition: 0.4s;
+
+    }
+    #botoes button p{
+font-family: 'Inter';
+font-weight: 900;
+font-size: 20px;
+line-height: 24px;
+text-align: center;
+color: #FFFFFF;
+
+    }
+    #pbtn{
+
+font-family: 'Inter';
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+text-align: center;
+color: #024959;
+    }
+
+    #rodape{
+        height: 45vh;
+        background-color: #012E40;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+    #endereco p{
+    font-family: 'Inter';
+    padding-top: 3%;
+    font-weight: 200;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #FFFFFF;
+    }
+    #redes{
+        display: flex;
+        gap: 10%;
+        width: 240px;
+    }
+    
+    #redes svg{
+        width: 50%;
+        fill: white;
+    }
+    
+    #divemailrodape{
+        display: flex;
+        align-items: center;
+        width: 240px;
+        gap: 10%;
+        margin-top: 10%;
+    
+    }
+    #divemailrodape svg{
+        width: 20%;
+        fill: white;
+    }
+    
+    #divemailrodape p{
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #FFFFFF;
+    
+    }
+
+    /* ===========================
+   Responsividade Mobile
+=========================== */
+@media (max-width: 768px) {
+
+    /* Header 1 */
+    #header1 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    #pesquisa {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #pesquisa input {
+        width: 65%;
+        font-size: 14px;
+    }
+
+    #quadrado {
+        width: 20%;
+        height: 4vh;
+    }
+
+    #headesvgs {
+        width: 100%;
+        justify-content: flex-end;
+        gap: 1rem;
+    }
+
+    #headesvgs svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    /* Header 2 */
+    #header2 {
+        height: auto;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .lista, .home {
+        font-size: 16px;
+    }
+
+    /* Section Cadastro */
+    #sectioncadastro {
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    #sectioncadastro div {
+        height: auto;
+        gap: 2rem;
+    }
+
+    #sectioncadastro input {
+        width: 90%;
+        height: 50px;
+        font-size: 16px;
+    }
+
+    #botoes {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    #botoes button {
+        width: 70%;
+        height: 50px;
+        font-size: 18px;
+    }
+
+    #botoes button p {
+        font-size: 18px;
+    }
+
+    #p1, #p2, #p3, #pbtn {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    /* Rodapé */
+    #rodape {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+
+    #endereco p {
+        font-size: 14px;
+    }
+
+    #redes {
+        width: 100%;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    #redes svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    #divemailrodape {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+
+    #divemailrodape svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    #divemailrodape p {
+        font-size: 14px;
+    }
+}
+

@@ -1,0 +1,338 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+font-family: "Poppins", sans-serif;}
+
+#header1{
+    background-color: #012E40;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+#pesquisa{
+    display: flex;
+}
+#pesquisa input{
+    width: 700px;
+    height: 4vh;
+}
+#quadrado{
+    height: 4vh;
+    background-color:#024959 ;
+    width: 6%;
+    position: relative;
+}
+#lupa{
+    width: 13px;
+    fill: white;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+#headesvgs svg{
+    width: 40%;
+    fill: white;
+}
+#headesvgs svg:hover{
+    fill:#0b778f;
+}
+#headesvgs{
+    width: 10%;
+    display: flex;
+    gap: 10%;
+}
+#header2{
+    
+width: 100%;
+height: 7vh;
+background: #D9D9D9;
+justify-content:center;
+}
+
+ul{
+    display: flex;
+    list-style: none; 
+    justify-content: center;
+    gap: 10%;
+    
+}
+
+.home{
+width: 71px;
+height: 29px;
+font-family: 'Inter';
+font-style: italic;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+color: #024959;}
+
+.lista{
+
+width: 95px;
+height: 29px;
+font-family: 'Inter';
+font-style: italic;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+color: #000000;
+}
+
+.lista:hover{
+    color: #024959;
+}
+
+#promocaoclassico{
+    text-align: center;
+    width: 100%;
+    margin-top: 3%;
+    margin-bottom: 4%;
+}
+
+#sectionmarcas{
+    background-color: #5F8392;
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sectionpromocoes{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7%;
+}
+#promocao1{
+
+width: 598.49px;
+height: 345px;
+background-color: #024959;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+}
+
+#borda{
+    border: white 1px;
+    
+}
+#borda p{
+width: 343px;
+height: 28px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+color: #FFFFFF;
+margin-top: 7%;
+}
+#p1{
+font-family: 'Inter';
+font-weight: 900;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+color: #FFFFFF;
+margin-top: 15%;
+}
+#p2{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 200;
+font-size: 16px;
+line-height: 19px;
+text-align: center;
+color: #FFFEFE;
+
+}
+#p3{
+
+
+font-family: 'Inter';
+font-weight: 800;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+color: #FFFFFF;
+}
+#divinfo{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+}
+#divinfo div{
+    text-align: center;
+}
+#btncomprar{
+
+width: 234.92px;
+height: 56.45px;
+background: #9fc9db;
+border-radius: 30px;
+
+}
+#btncomprar p{
+font-family: 'Inter';
+font-weight: 700;
+font-size: 36px;
+line-height: 44px;
+text-align: center;
+color: #000000;
+}
+#btncomprar:hover{
+    background: #ffffff;
+    transition: 0.5s;
+    
+}
+#btncomprar:hover p{
+    color: #012E40;
+    transition: 0.5s;
+}
+
+#rodape{
+    height: 45vh;
+    background-color: #012E40;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#endereco p{
+font-family: 'Inter';
+padding-top: 3%;
+font-weight: 200;
+font-size: 16px;
+line-height: 24px;
+text-align: center;
+color: #FFFFFF;
+}
+#redes{
+    display: flex;
+    gap: 10%;
+    width: 240px;
+}
+
+#redes svg{
+    width: 50%;
+    fill: white;
+}
+
+#divemailrodape{
+    display: flex;
+    align-items: center;
+    width: 240px;
+    gap: 10%;
+    margin-top: 10%;
+
+}
+#divemailrodape svg{
+    width: 20%;
+    fill: white;
+}
+
+#divemailrodape p{
+font-family: 'Inter';
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+color: #FFFFFF;
+
+}
+
+@media (max-width: 1024px) {
+    #pesquisa input {
+        width: 400px;
+    }
+    #sectionpromocoes {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 30px;
+    }
+    #promocao1 {
+        width: 80%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    #header1 {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+    #pesquisa {
+        width: 90%;
+    }
+    #pesquisa input {
+        width: 100%;
+    }
+    #quadrado {
+        width: 15%;
+    }
+    #headesvgs {
+        width: 40%;
+        justify-content: center;
+    }
+    #sectionmarcas {
+        height: auto;
+        padding: 20px;
+    }
+    #rodape {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+    #redes {
+        justify-content: center;
+    }
+    #divemailrodape {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px 0;
+    }
+    #pesquisa {
+        flex-direction: column;
+        align-items: center;
+    }
+    #quadrado {
+        margin-top: 5px;
+        width: 100%;
+        height: 40px;
+    }
+    #headesvgs {
+        width: 100%;
+        justify-content: space-around;
+    }
+    #promocao1 {
+        font-size: 14px;
+    }
+    #btncomprar {
+        width: 100%;
+    }
+    #btncomprar p {
+        font-size: 20px;
+    }
+    #endereco p {
+        font-size: 14px;
+    }
+}

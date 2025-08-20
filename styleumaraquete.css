@@ -1,0 +1,470 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+font-family: "Poppins", sans-serif;}
+
+#header1{
+    background-color: #012E40;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+#pesquisa{
+    display: flex;
+}
+#pesquisa input{
+    width: 700px;
+    height: 4vh;
+}
+#quadrado{
+    height: 4vh;
+    background-color:#024959 ;
+    width: 6%;
+    position: relative;
+}
+#lupa{
+    width: 13px;
+    fill: white;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+#headesvgs svg{
+    width: 40%;
+    fill: white;
+}
+#headesvgs svg:hover{
+    fill:#0b778f;
+}
+#headesvgs{
+    width: 10%;
+    display: flex;
+    gap: 10%;
+}
+#header2{
+    
+width: 100%;
+height: 7vh;
+background: #D9D9D9;
+justify-content:center;
+}
+
+ul{
+    display: flex;
+    list-style: none; 
+    justify-content: center;
+    gap: 10%;
+    
+}
+
+.home{
+width: 71px;
+height: 29px;
+font-family: 'Inter';
+font-style: italic;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+color: #024959;}
+
+.lista{
+
+width: 95px;
+height: 29px;
+font-family: 'Inter';
+font-style: italic;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+color: #000000;
+}
+
+.lista:hover{
+    color: #024959;
+}
+#secproduto{
+    height: 160vh;
+}
+#produtogeral{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 7%;
+
+}
+#divinfo{
+    height: 75vh;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around
+}
+#p1{
+font-family: 'Mulish';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 30px;
+color: #000000;
+
+
+}
+#p2{
+font-family: 'Mukta';
+font-style: normal;
+font-weight: 800;
+font-size: 40px;
+line-height: 66px;
+color: #024959;
+}
+#p2 span{
+
+font-family: 'Mukta';
+font-style: normal;
+font-weight: 800;
+font-size: 20px;
+line-height: 33px;
+color: #024959;
+
+
+}
+#p3{
+font-family: 'Mukta';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 33px;
+
+color: #000000;
+
+
+}
+#p4{
+font-family: 'Mulish';
+font-weight: 700;
+font-size: 18px;
+line-height: 25px;
+color: #000000;
+
+
+}
+#divtamanhos{
+    display: flex;
+    gap: 3%;
+}
+#divtamanhos div:hover{
+background: #5F8392;
+border: 1px solid #000000;
+color: #000000;
+cursor: pointer;
+
+
+}
+
+
+#t1{
+box-sizing: border-box;
+width: 88px;
+height: 48px;
+background: #FFFFFF;
+border: 1px solid #000000;
+font-family: 'Mulish';
+font-weight: 800;
+font-size: 14px;
+line-height: 18px;
+color: #000000;
+text-align: center;
+align-content: center;
+
+
+}
+#divinfo button{
+width: 470px;
+height: 47px;
+background: #012E40;
+font-family: 'Mulish';
+font-weight: 1000;
+font-size: 16px;
+line-height: 20px;
+color: #FFFFFF;
+}
+ #divinfo button:hover{
+
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1.7px solid #012E40;
+    transition: 0.4s;
+    color:#012E40 ;
+
+    }
+    #divaval{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    #divaval div p{
+        padding-bottom: 10px;
+        padding-left: 6px
+    }
+    #inputaval{
+box-sizing: border-box;
+
+width: 300px;
+height: 96px;
+background: #F8F8F8;
+border: 1px solid #000000;
+
+    }
+
+    #divespecifi{
+        margin-top: 50px;
+        margin-left: 8%;
+        margin-right: 8%;
+        width: 84%;
+        height: 50vh;
+        box-sizing: border-box;
+        background: #FFFFFF;
+        border: 1.7px solid #024959;
+        display: flex;
+        gap: 10%;
+       
+        
+        
+    }
+    #divespecifi div{
+        width: 50%;
+        padding-left: 40px;
+    }
+    #esptitulo{
+
+font-family: 'Mulish';
+font-weight: 1000;
+font-size: 20px;
+line-height: 25px;
+color: #024959;
+padding: 40px;
+
+    }
+    #espdiv2{
+        width: 50%;
+        padding-left: 40px;
+        padding-top: 100px;
+    }
+
+    #rodape{
+        height: 45vh;
+        background-color: #012E40;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+    #endereco p{
+    font-family: 'Inter';
+    padding-top: 3%;
+    font-weight: 200;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #FFFFFF;
+    }
+    #redes{
+        display: flex;
+        gap: 10%;
+        width: 240px;
+    }
+    
+    #redes svg{
+        width: 50%;
+        fill: white;
+    }
+    
+    #divemailrodape{
+        display: flex;
+        align-items: center;
+        width: 240px;
+        gap: 10%;
+        margin-top: 10%;
+    
+    }
+    #divemailrodape svg{
+        width: 20%;
+        fill: white;
+    }
+    
+    #divemailrodape p{
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #FFFFFF;
+    
+    }
+
+    @media (max-width: 768px) {
+
+    
+    #header1 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    #pesquisa {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #pesquisa input {
+        width: 65%;
+        font-size: 14px;
+    }
+
+    #quadrado {
+        width: 20%;
+        height: 4vh;
+    }
+
+    #headesvgs {
+        width: 100%;
+        justify-content: flex-end;
+        gap: 1rem;
+    }
+
+    #headesvgs svg {
+        width: 25px;
+        height: 25px;
+    }
+
+   
+    #header2 {
+        height: auto;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .lista, .home {
+        font-size: 16px;
+    }
+
+    
+    #produtogeral {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+        gap: 2rem;
+    }
+
+    #divinfo {
+        width: 90%;
+        height: auto;
+        gap: 1rem;
+    }
+
+    #p1 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    #p2 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    #p2 span {
+        font-size: 16px;
+    }
+
+    #p3 {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    #p4 {
+        font-size: 16px;
+    }
+
+    #divtamanhos {
+        flex-wrap: wrap;
+        gap: 2%;
+    }
+
+    #t1 {
+        width: 60px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    #divinfo button {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    #divespecifi {
+        flex-direction: column;
+        width: 95%;
+        margin: 2rem auto;
+        gap: 1rem;
+        height: auto;
+    }
+
+    #divespecifi div {
+        width: 100%;
+        padding-left: 1rem;
+        padding-top: 1rem;
+    }
+
+    #espdiv2 {
+        padding-top: 1rem;
+    }
+
+    
+    #rodape {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+
+    #endereco p {
+        font-size: 14px;
+    }
+
+    #redes {
+        width: 100%;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    #redes svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    #divemailrodape {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+
+    #divemailrodape svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    #divemailrodape p {
+        font-size: 14px;
+    }
+}
+    

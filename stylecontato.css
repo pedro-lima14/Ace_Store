@@ -1,0 +1,363 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;}
+    
+    #header1{
+        background-color: #012E40;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    
+    }
+    #pesquisa{
+        display: flex;
+    }
+    #pesquisa input{
+        width: 700px;
+        height: 4vh;
+    }
+    #quadrado{
+        height: 4vh;
+        background-color:#024959 ;
+        width: 6%;
+        position: relative;
+    }
+    #lupa{
+        width: 13px;
+        fill: white;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+    #headesvgs svg{
+        width: 40%;
+        fill: white;
+    }
+    #headesvgs svg:hover{
+        fill:#0b778f;
+    }
+    #headesvgs{
+        width: 10%;
+        display: flex;
+        gap: 10%;
+    }
+    #header2{
+        
+    width: 100%;
+    height: 7vh;
+    background: #D9D9D9;
+    justify-content:center;
+    }
+    
+    ul{
+        display: flex;
+        list-style: none; 
+        justify-content: center;
+        gap: 10%;
+        
+    }
+    
+    .home{
+    width: 71px;
+    height: 29px;
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 29px;
+    color: #024959;}
+    
+    .lista{
+    
+    width: 95px;
+    height: 29px;
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 29px;
+    color: #000000;
+    }
+    
+    .lista:hover{
+        color: #024959;
+    }
+
+    #sectcontato{
+        height: 110vh;
+    }
+
+    #titulo{
+
+font-family: 'Inter';
+font-weight: 700;
+font-size: 48px;
+line-height: 58px;
+color: #000000;
+backdrop-filter: blur(2px);
+padding-left: 180px;
+padding-top: 40px;
+
+    }
+
+    #formsmapa{
+        display: flex;
+        justify-content: center;
+        margin-top: 4%;
+        gap: 5%;
+    }
+    #forms{
+        box-sizing: border-box;
+        border: 2px solid #000000;
+        width: 600px;
+        align-items: center;
+        padding-left: 10px;
+
+    }
+    #forms p{
+
+font-family: 'Mukta';
+font-style: normal;
+font-weight: 800;
+font-size: 25px;
+line-height: 66px;
+color: #000000;
+    }
+    #forms input{
+        box-sizing: border-box;
+        width: 487px;
+        height: 30px;
+        background: #F8F8F8;
+        border: 1px solid #000000;
+        border-radius: 17px;
+
+    }
+    #cmpmensagem{
+    box-sizing: border-box;
+    width: 487px;
+    height: 93px;
+    left: 56px;
+    top: 653px;
+    background: #F8F8F8;
+    border: 1px solid #000000;
+    border-radius: 17px;
+
+    }
+    #divbtn{
+        width: 100%;
+        text-align: right;
+        padding-right: 30px;
+        padding-top: 40px;
+
+    }
+    #divbtn button{
+        height: 5vh;
+        width: 200px;
+        background: #024959;
+        border-radius: 20px;
+        font-family: 'Inter';
+        font-weight: 900;
+        font-size: 20px;
+        line-height: 24px;
+        text-align: center;
+        color: #FFFFFF;
+
+
+    }
+    #divbtn button:hover{
+
+        box-sizing: border-box;
+        background: #FFFFFF;
+        border: 1.7px solid #024959;
+        border-radius: 68px;
+        transition: 0.4s;
+        color:#024959 ;
+    
+        }
+        #rodape{
+            height: 45vh;
+            background-color: #012E40;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        
+        #endereco p{
+        font-family: 'Inter';
+        padding-top: 3%;
+        font-weight: 200;
+        font-size: 16px;
+        line-height: 24px;
+        text-align: center;
+        color: #FFFFFF;
+        }
+        #redes{
+            display: flex;
+            gap: 10%;
+            width: 240px;
+        }
+        
+        #redes svg{
+            width: 50%;
+            fill: white;
+        }
+        
+        #divemailrodape{
+            display: flex;
+            align-items: center;
+            width: 240px;
+            gap: 10%;
+            margin-top: 10%;
+        
+        }
+        #divemailrodape svg{
+            width: 20%;
+            fill: white;
+        }
+        
+        #divemailrodape p{
+        font-family: 'Inter';
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 19px;
+        color: #FFFFFF;
+        
+        }
+
+        /* ============================= */
+/* Responsividade para dispositivos móveis */
+/* ============================= */
+
+@media screen and (max-width: 768px) {
+    /* Header 1 */
+    #header1 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    #pesquisa {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #pesquisa input {
+        width: 80%;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    #quadrado {
+        width: 15%;
+        height: 35px;
+    }
+
+    #headesvgs {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    #headesvgs svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    /* Header 2 - menu */
+    #header2 ul {
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+    }
+
+    .home, .lista {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    /* Seção contato */
+    #sectcontato {
+        height: auto;
+        padding: 20px;
+    }
+
+    #titulo {
+        font-size: 32px;
+        padding-left: 10px;
+        padding-top: 20px;
+    }
+
+    #formsmapa {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    #forms {
+        width: 90%;
+        padding-left: 10px;
+    }
+
+    #forms input, #cmpmensagem {
+        width: 100%;
+    }
+
+    #divbtn {
+        padding-right: 0;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    #divbtn button {
+        width: 80%;
+    }
+
+    iframe {
+        width: 90%;
+        height: 300px;
+    }
+
+    /* Rodapé */
+    #rodape {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    #endereco p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    #redes {
+        width: 60%;
+        justify-content: space-around;
+    }
+
+    #redes svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    #divemailrodape {
+        width: 80%;
+        justify-content: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    #divemailrodape svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    #divemailrodape p {
+        font-size: 14px;
+    }
+}
